@@ -133,25 +133,17 @@ The management team requires a detailed analysis of both OTT Platform to support
 
   1. Total content items
   2. Total users
-  3. Paid users
-  4. Paid users %
-  5. Active users
-  6. Inactive users
-  7. Inactive Rate (%)
-  8. Active Rate (%)
-  9. Upgraded users
-  10. Upgrade Rate (%)
-  11. Downgraded users
-  12. Downgrade Rate (%)
-  13. Total watch time (hrs)
-  14. Average watch time (hrs)
-  15. Monthly users Growth Rate (%)
-  16. Upgrade/Downgrade Rate (%)
-
-
+  3. Paid users & Paid users %
+  4. Active users & Active Rate (%)
+  5. Inactive users & Inactive Rate (%)
+  6. Upgraded users & Upgrade Rate (%)
+  7. Downgraded users & Downgrade Rate (%)
+  8. Total watch time (hrs)
+  9. Average watch time (hrs)
+  10. Monthly users Growth Rate (%)
+  11. Upgrade/Downgrade Rate (%)
 
 ## **6. Analysis Process**
-
 
 
 **1. Data Collection:** Import datasets into MySQL
@@ -269,7 +261,7 @@ FROM jotstar\_db.subscribers
 
 GROUP BY age\_group;
 
-##### **2)Work on City Tier:**
+##### **2) Work on City Tier:**
 
 SELECT city\_tier,
 
@@ -284,7 +276,7 @@ FROM jotstar\_db.subscribers
 GROUP BY city\_tier;
 
 
-##### **3)Work Subscription Plan:**
+##### **3) Work Subscription Plan:**
 
 SELECT subscription\_plan,
 
@@ -316,7 +308,7 @@ GROUP BY age\_group;
 
 ##### 
 
-##### **2)Work on City Tier:**
+##### **2) Work on City Tier:**
 
 SELECT city\_tier,
 
@@ -332,7 +324,7 @@ GROUP BY city\_tier;
 
 ##### 
 
-##### **3)Work Subscription Plan:**
+##### **3) Work Subscription Plan:**
 
 SELECT subscription\_plan,
 
