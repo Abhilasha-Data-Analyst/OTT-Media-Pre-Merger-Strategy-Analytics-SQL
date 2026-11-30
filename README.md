@@ -924,9 +924,7 @@ SUM(months\_after\*CASE new\_subscription\_plan WHEN 'VIP' THEN 159 WHEN 'Premiu
 #### **📊 Project Walkthrough Video**
 https://github.com/user-attachments/assets/20c3bf94-e4d7-4a5d-9246-5d638340e457
 
-#### **Contact**
-
-Abhilasha- Data Analyst
-
+#### **Contact**: 
+Abhilasha
 📧 Email: connectspace.abhilasha@gmail.com
 
